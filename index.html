@@ -1,400 +1,483 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Geneva Daugdaug - Designer & Virtual Assistant</title>
+  <meta name="description" content="Geneva Daugdaug - Graphic Designer, Virtual Assistant and IT Administrator. Brand visuals, websites, DNS, automation and digital support." />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-  <!-- ── NAV ── -->
-  <nav>
-    <span class="nav-logo">Geneva Daugdaug</span>
-    <ul class="nav-links">
-      <li><a href="#hero">Home</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="https://www.upwork.com/freelancers/~018397ada8abcbda99" target="_blank" class="nav-hire">Hire Me</a></li>
-    </ul>
-  </nav>
+  <!-- MOBILE TOP BAR -->
+  <header class="topbar">
+    <button class="icon-btn" data-open="info" aria-label="Open profile" aria-controls="infoBar" aria-expanded="false">
+      <span class="dots"><i></i><i></i><i></i></span>
+    </button>
+    <span class="topbar-name">Geneva Daugdaug</span>
+    <button class="icon-btn" data-open="menu" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
+      <span class="burger"><i></i><i></i><i></i></span>
+    </button>
+  </header>
 
-  <!-- ── HERO ── -->
-  <section id="hero">
-    <div class="hero-orb-1"></div>
-    <div class="hero-orb-2"></div>
-    <div class="hero-orb-3"></div>
+  <div class="app">
 
-    <!-- Left -->
-    <div class="hero-left">
-      <div class="badge">
-        <span class="badge-dot"></span>
-        Available for Freelance Work
+    <!-- ══ INFO BAR ══ -->
+    <aside class="info-bar" id="infoBar" aria-label="Profile">
+      <div class="info-head">
+        <div class="avatar">
+          <div class="avatar-img">
+            <picture>
+              <source srcset="imgs/gnv-nobg.webp" type="image/webp" />
+              <img src="imgs/gnv-nobg.png" alt="Geneva Daugdaug" width="90" height="90" />
+            </picture>
+          </div>
+          <span class="avatar-dot" title="Available for work"></span>
+        </div>
+        <h2 class="info-name">Geneva Daugdaug</h2>
+        <p class="info-role">Graphic Designer &amp; Virtual Assistant,<br />IT Administrator</p>
       </div>
 
-      <h1 class="hero-headline">
-        Hi, I'm<br/>
-        <span class="name-glow">Geneva</span><br/>
-        Designer &amp; VA
-      </h1>
+      <div class="info-scroll">
+        <dl class="info-group">
+          <div class="info-row"><dt>Residence:</dt><dd>Philippines</dd></div>
+          <div class="info-row"><dt>City:</dt><dd>Cordova, Cebu</dd></div>
+          <div class="info-row"><dt>Freelance:</dt><dd class="hl">Available</dd></div>
+        </dl>
 
-      <p class="hero-sub">
-        I help businesses grow through compelling visual design and seamless digital operations from brand identity to full website builds and back-end support.
-      </p>
+        <div class="info-group rings">
+          <div>
+            <div class="ring" data-value="98">
+              <svg viewBox="0 0 70 70" aria-hidden="true"><circle class="track" cx="35" cy="35" r="30" /><circle class="fill" cx="35" cy="35" r="30" /></svg>
+              <span class="ring-val">98%</span>
+            </div>
+            <div class="ring-label">Canva</div>
+          </div>
+          <div>
+            <div class="ring" data-value="95">
+              <svg viewBox="0 0 70 70" aria-hidden="true"><circle class="track" cx="35" cy="35" r="30" /><circle class="fill" cx="35" cy="35" r="30" /></svg>
+              <span class="ring-val">95%</span>
+            </div>
+            <div class="ring-label">WordPress</div>
+          </div>
+          <div>
+            <div class="ring" data-value="92">
+              <svg viewBox="0 0 70 70" aria-hidden="true"><circle class="track" cx="35" cy="35" r="30" /><circle class="fill" cx="35" cy="35" r="30" /></svg>
+              <span class="ring-val">92%</span>
+            </div>
+            <div class="ring-label">Photoshop</div>
+          </div>
+        </div>
 
-      <div class="hero-actions">
-        <a href="#services" class="btn-fill">View My Services</a>
-        <a href="https://www.upwork.com/freelancers/~018397ada8abcbda99" target="_blank" class="btn-outline">Work With Me</a>
+        <div class="info-group">
+          <div class="bar">
+            <div class="bar-head"><span>Virtual Assistance</span><span>90%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-value="90"></div></div>
+          </div>
+          <div class="bar">
+            <div class="bar-head"><span>DNS &amp; Domains</span><span>88%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-value="88"></div></div>
+          </div>
+          <div class="bar">
+            <div class="bar-head"><span>Project Management</span><span>85%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-value="85"></div></div>
+          </div>
+        </div>
+
+        <ul class="info-group checklist">
+          <li>Elementor, Shopify, Wix</li>
+          <li>Kajabi, Mailchimp, Zapier</li>
+          <li>ClickUp, Asana, Podio</li>
+          <li>Microsoft 365, Zendesk</li>
+        </ul>
       </div>
 
-      <div class="social-pills">
-        <a href="https://www.linkedin.com/in/geneva-daugdaug-bb7b15140/" target="_blank" class="social-pill">
+      <div class="info-social">
+        <a href="https://www.linkedin.com/in/geneva-daugdaug-bb7b15140/" target="_blank" rel="noopener" aria-label="LinkedIn">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-          LinkedIn
         </a>
-        <a href="https://www.youtube.com/channel/UCPqZDycrBTsmSQRcVuM3-6Q" target="_blank" class="social-pill">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#04050d"/></svg>
-          YouTube
+        <a href="https://www.youtube.com/channel/UCPqZDycrBTsmSQRcVuM3-6Q" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.75 15.02V8.98L15.5 12z"/></svg>
         </a>
-        <a href="https://www.upwork.com/freelancers/~018397ada8abcbda99" target="_blank" class="social-pill">
+        <a href="https://www.upwork.com/freelancers/~018397ada8abcbda99" target="_blank" rel="noopener" aria-label="Upwork">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H8.559v7.112c-.002 1.406-1.141 2.546-2.547 2.546-1.405 0-2.543-1.14-2.543-2.546V3.492H1.468v7.112c0 2.815 2.293 5.109 5.109 5.109 2.815 0 5.108-2.294 5.108-5.109v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.521l1.213-5.71c1.063.679 2.285 1.109 3.841 1.109 3.1 0 5.623-2.523 5.623-5.623 0-3.1-2.523-5.623-5.623-5.623z"/></svg>
-          Upwork
+        </a>
+        <a href="vibe-codex.html" aria-label="Vibe Codex">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>
         </a>
       </div>
+    </aside>
+
+    <!-- ══ CONTENT ══ -->
+    <main class="content">
+
+      <!-- HOME -->
+      <section id="home" data-label="Home">
+        <div class="hero">
+          <div class="hero-bg" aria-hidden="true"><span class="hero-ring r1"></span><span class="hero-ring r2"></span></div>
+          <div class="hero-text">
+            <h1>Design, Build &amp; Support, All in One Place!</h1>
+            <p class="hero-code"><span class="tag">&lt;code&gt;</span> <span id="typed" class="typed">I design brand visuals.</span> <span class="tag">&lt;/code&gt;</span></p>
+            <div class="hero-actions">
+              <a class="btn" href="https://www.upwork.com/freelancers/~018397ada8abcbda99" target="_blank" rel="noopener">Hire me</a>
+              <a class="link" href="#services">View services</a>
+            </div>
+          </div>
+          <div class="hero-person" aria-hidden="true">
+            <picture>
+              <source srcset="imgs/gnv-nobg.webp" type="image/webp" />
+              <img src="imgs/gnv-nobg.png" alt="" />
+            </picture>
+          </div>
+        </div>
+
+        <div class="counters">
+          <div class="counter reveal"><span class="counter-num" data-count="8" data-suffix="+">8+</span><span class="counter-label">Years Experience</span></div>
+          <div class="counter reveal"><span class="counter-num" data-count="20" data-suffix="+">20+</span><span class="counter-label">Completed Projects</span></div>
+          <div class="counter reveal"><span class="counter-num" data-count="100" data-suffix="%">100%</span><span class="counter-label">Client Satisfaction</span></div>
+          <div class="counter reveal"><span class="counter-num">24/7</span><span class="counter-label">Reliable Support</span></div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services" data-label="Services">
+        <h3 class="section-title">My Services</h3>
+        <div class="services">
+          <article class="card service reveal">
+            <span class="service-num">01</span>
+            <h4>Graphics Design</h4>
+            <p>Eye-catching visuals for branding, social media, and marketing materials.</p>
+            <div class="tags"><span>Photoshop</span><span>Illustrator</span><span>Canva</span></div>
+          </article>
+          <article class="card service reveal">
+            <span class="service-num">02</span>
+            <h4>Website Development</h4>
+            <p>Beautiful, fast websites on the platforms that work best for your goals.</p>
+            <div class="tags"><span>WordPress</span><span>Elementor</span><span>Shopify</span><span>Wix</span></div>
+          </article>
+          <article class="card service reveal">
+            <span class="service-num">03</span>
+            <h4>Domains &amp; DNS</h4>
+            <p>Domain registration, DNS configuration, and technical setup handled seamlessly.</p>
+            <div class="tags"><span>A Records</span><span>CNAME</span><span>MX / TXT</span></div>
+          </article>
+          <article class="card service reveal">
+            <span class="service-num">04</span>
+            <h4>Marketing &amp; Tools</h4>
+            <p>Full-funnel setup from email campaigns to automation workflows.</p>
+            <div class="tags"><span>Kajabi</span><span>Mailchimp</span><span>Zapier</span><span>Zoho</span></div>
+          </article>
+          <article class="card service reveal">
+            <span class="service-num">05</span>
+            <h4>Project Management</h4>
+            <p>Keeping your team organized and projects on track with the right tools.</p>
+            <div class="tags"><span>ClickUp</span><span>Asana</span><span>Podio</span></div>
+          </article>
+          <article class="card service reveal">
+            <span class="service-num">06</span>
+            <h4>Productivity &amp; Support</h4>
+            <p>Admin support, helpdesk, and productivity suite management for your team.</p>
+            <div class="tags"><span>M365</span><span>Freshdesk</span><span>Zendesk</span></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- HISTORY -->
+      <section id="history" data-label="History">
+        <h3 class="section-title">Work History</h3>
+        <div class="timeline">
+          <article class="tl-item reveal">
+            <div class="card tl-card">
+              <div class="tl-head">
+                <div>
+                  <h4>Graphics Designer / Virtual Assistant</h4>
+                  <p class="tl-org">Worldwide Holdings</p>
+                </div>
+                <span class="pill">United States</span>
+              </div>
+            </div>
+          </article>
+          <article class="tl-item reveal">
+            <div class="card tl-card">
+              <div class="tl-head">
+                <div>
+                  <h4>ICT Officer-in-Charge / IT Administrator</h4>
+                  <p class="tl-org">ICT Office, Municipality of Cordova</p>
+                </div>
+                <span class="pill">Philippines</span>
+              </div>
+            </div>
+          </article>
+          <article class="tl-item reveal">
+            <div class="card tl-card">
+              <div class="tl-head">
+                <div>
+                  <h4>Web Developer</h4>
+                  <p class="tl-org">Cebu Web Designs</p>
+                </div>
+                <span class="pill">Cebu City</span>
+              </div>
+            </div>
+          </article>
+          <article class="tl-item reveal">
+            <div class="card tl-card">
+              <div class="tl-head">
+                <div>
+                  <h4>Technical Virtual Assistant</h4>
+                  <p class="tl-org">Jezweb Pty Ltd</p>
+                </div>
+                <span class="pill">Australia</span>
+              </div>
+            </div>
+          </article>
+          <article class="tl-item reveal">
+            <div class="card tl-card">
+              <div class="tl-head">
+                <div>
+                  <h4>Microsoft 365 IT Admin Support</h4>
+                  <p class="tl-org">Microsoft</p>
+                </div>
+                <span class="pill">United States</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" data-label="Projects">
+        <div class="section-head">
+          <h3 class="section-title">Recent Projects</h3>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="active" data-filter="all">All Categories</button>
+            <button data-filter="live">Live Apps</button>
+            <button data-filter="local">Local Builds</button>
+          </div>
+        </div>
+        <div class="projects">
+          <a class="project c1 reveal" data-cat="live" href="vibe-codex.html">
+            <div class="project-art art-yellow"><span class="project-icon">🌐</span><span class="status">Live</span></div>
+            <div class="project-info"><h4>Personal Website</h4><p>HTML, CSS, JavaScript, Vercel</p></div>
+          </a>
+          <a class="project tall c2 reveal" data-cat="local" href="vibe-codex.html">
+            <div class="project-art art-dark"><span class="project-icon">🎰</span><span class="status">Local</span></div>
+            <div class="project-info"><h4>Casino App</h4><p>React 19, Vite, Zustand, Recharts</p></div>
+          </a>
+          <a class="project c3 reveal" data-cat="live" href="vibe-codex.html">
+            <div class="project-art art-light"><span class="project-icon">🏛️</span><span class="status">Live</span></div>
+            <div class="project-info"><h4>HR App</h4><p>Node.js, Supabase, Vercel</p></div>
+          </a>
+          <a class="project c1 reveal" data-cat="local" href="vibe-codex.html">
+            <div class="project-art art-dark"><span class="project-icon">📊</span><span class="status">Local</span></div>
+            <div class="project-info"><h4>Casino App - Reports</h4><p>React 19, Recharts, ExcelJS</p></div>
+          </a>
+          <a class="project tall c2 reveal" data-cat="live" href="vibe-codex.html">
+            <div class="project-art art-yellow"><span class="project-icon">🗓️</span><span class="status">Live</span></div>
+            <div class="project-info"><h4>HR App - DTR Generator</h4><p>JavaScript, ExcelJS, xlsx</p></div>
+          </a>
+          <a class="project c3 reveal" data-cat="local" href="vibe-codex.html">
+            <div class="project-art art-yellow"><span class="project-icon">💰</span><span class="status">Local</span></div>
+            <div class="project-info"><h4>Budget Tracker</h4><p>JavaScript, Supabase, Chart.js</p></div>
+          </a>
+          <a class="project c1 reveal" data-cat="local" href="vibe-codex.html">
+            <div class="project-art art-light"><span class="project-icon">🏋️</span><span class="status">Ongoing</span></div>
+            <div class="project-info"><h4>Fitness Tracker</h4><p>React 19, TypeScript, PWA</p></div>
+          </a>
+          <a class="project project-more c3 reveal" href="vibe-codex.html">
+            <span class="more-count">7</span>
+            <span class="more-text">Systems built.<br />See the full docs in Vibe Codex.</span>
+            <span class="link">Open Vibe Codex</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" data-label="Contact">
+        <h3 class="section-title">Contact Information</h3>
+        <div class="contact-grid">
+          <dl class="card contact-card reveal">
+            <div class="info-row"><dt>Country:</dt><dd>Philippines</dd></div>
+            <div class="info-row"><dt>City:</dt><dd>Cordova, Cebu</dd></div>
+            <div class="info-row"><dt>Timezone:</dt><dd>GMT+8</dd></div>
+          </dl>
+          <dl class="card contact-card reveal">
+            <div class="info-row"><dt>Platform:</dt><dd>Upwork</dd></div>
+            <div class="info-row"><dt>Status:</dt><dd class="hl">Available</dd></div>
+            <div class="info-row"><dt>Support:</dt><dd>24/7</dd></div>
+          </dl>
+          <dl class="card contact-card reveal">
+            <div class="info-row"><dt>LinkedIn:</dt><dd><a href="https://www.linkedin.com/in/geneva-daugdaug-bb7b15140/" target="_blank" rel="noopener">Connect</a></dd></div>
+            <div class="info-row"><dt>YouTube:</dt><dd><a href="https://www.youtube.com/channel/UCPqZDycrBTsmSQRcVuM3-6Q" target="_blank" rel="noopener">Subscribe</a></dd></div>
+            <div class="info-row"><dt>Upwork:</dt><dd><a href="https://www.upwork.com/freelancers/~018397ada8abcbda99" target="_blank" rel="noopener">View profile</a></dd></div>
+          </dl>
+        </div>
+
+        <div class="card cta reveal">
+          <div>
+            <h3>Ready to start your project?</h3>
+            <p>Brand visuals, a new website, or someone to keep your digital operations running. Let's talk.</p>
+          </div>
+          <a class="btn" href="https://www.upwork.com/freelancers/~018397ada8abcbda99" target="_blank" rel="noopener">Let's work together</a>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <span>&copy; 2026 Geneva Daugdaug</span>
+      </footer>
+    </main>
+
+    <!-- ══ NAV BAR ══ -->
+    <nav class="nav-bar" aria-label="Sections">
+      <button class="menu-btn" data-open="menu" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
+        <span class="burger"><i></i><i></i><i></i></span>
+      </button>
+      <div class="nav-label"><span id="navLabel">Home</span></div>
+      <div class="nav-dots">
+        <a href="#home" data-nav="home" aria-label="Home"></a>
+        <a href="#services" data-nav="services" aria-label="Services"></a>
+        <a href="#history" data-nav="history" aria-label="History"></a>
+        <a href="#projects" data-nav="projects" aria-label="Projects"></a>
+        <a href="#contact" data-nav="contact" aria-label="Contact"></a>
+      </div>
+      <a class="to-top" href="#home" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg>
+      </a>
+    </nav>
+  </div>
+
+  <!-- DRAWER -->
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-label="Menu" inert>
+    <div class="drawer-head">
+      <button class="close-btn" data-close aria-label="Close menu"><span></span><span></span></button>
     </div>
-
-    <!-- Right -->
-    <div class="hero-right">
-      <div class="portrait-scene">
-        <div class="portrait-glow"></div>
-        <div class="ring-outer"></div>
-
-        <div class="portrait-img">
-          <picture>
-            <source srcset="imgs/gnv-nobg.webp" type="image/webp" />
-            <img src="imgs/gnv-nobg.png" alt="Geneva Daugdaug" />
-          </picture>
-        </div>
-
-        <!-- Floating particles -->
-        <div class="particle p1"></div>
-        <div class="particle p2"></div>
-        <div class="particle p3"></div>
-        <div class="particle p4"></div>
-        <div class="particle p5"></div>
-        <div class="particle p6"></div>
-        <div class="particle p7"></div>
-        <div class="particle p8"></div>
-
-        <!-- Floating chips -->
-        <div class="stat-chip chip-1">
-          <span class="chip-icon">🎨</span>
-          <div><div class="chip-label">Creative Designer</div><div class="chip-sub">Canva · Photoshop</div></div>
-        </div>
-        <div class="stat-chip chip-2">
-          <span class="chip-icon">⭐</span>
-          <div><div class="chip-label">Trusted by Clients</div><div class="chip-sub">20+ Projects</div></div>
-        </div>
-      </div>
+    <nav class="drawer-nav">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#services" data-nav="services">Services</a>
+      <a href="#history" data-nav="history">History</a>
+      <a href="#projects" data-nav="projects">Projects</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+    <div class="drawer-foot">
+      <a class="btn" href="https://www.upwork.com/freelancers/~018397ada8abcbda99" target="_blank" rel="noopener">Hire me</a>
     </div>
-  </section>
-
-  <!-- ── SERVICES ── -->
-  <section id="services">
-    <p class="section-eyebrow">What I Do</p>
-    <h2 class="section-title">Services I Offer</h2>
-    <div class="section-line"></div>
-    <p class="section-desc">End-to-end creative and digital services tailored to take your business further.</p>
-
-    <div class="services-grid">
-
-      <div class="service-card reveal">
-        <div class="service-icon-wrap">🎨</div>
-        <div class="service-name">Graphics Design</div>
-        <p class="service-desc">Eye-catching visuals for branding, social media, and marketing materials.</p>
-        <div class="tag-group">
-          <span class="tag">Photoshop</span>
-          <span class="tag">Illustrator</span>
-          <span class="tag">Canva</span>
-        </div>
-      </div>
-
-      <div class="service-card reveal reveal-delay-1">
-        <div class="service-icon-wrap">🌐</div>
-        <div class="service-name">Website Development</div>
-        <p class="service-desc">Beautiful, fast websites on the platforms that work best for your goals.</p>
-        <div class="tag-group">
-          <span class="tag">WordPress</span>
-          <span class="tag">Elementor</span>
-          <span class="tag">Shopify</span>
-          <span class="tag">Wix</span>
-        </div>
-      </div>
-
-      <div class="service-card reveal reveal-delay-2">
-        <div class="service-icon-wrap">📡</div>
-        <div class="service-name">Domains &amp; DNS</div>
-        <p class="service-desc">Domain registration, DNS configuration, and technical setup handled seamlessly.</p>
-        <div class="tag-group">
-          <span class="tag">A Records</span>
-          <span class="tag">CNAME</span>
-          <span class="tag">MX / TXT</span>
-        </div>
-      </div>
-
-      <div class="service-card reveal reveal-delay-3">
-        <div class="service-icon-wrap">📣</div>
-        <div class="service-name">Marketing &amp; Tools</div>
-        <p class="service-desc">Full-funnel setup from email campaigns to automation workflows.</p>
-        <div class="tag-group">
-          <span class="tag">Kajabi</span>
-          <span class="tag">Mailchimp</span>
-          <span class="tag">Zapier</span>
-          <span class="tag">Zoho</span>
-        </div>
-      </div>
-
-      <div class="service-card reveal reveal-delay-4">
-        <div class="service-icon-wrap">📋</div>
-        <div class="service-name">Project Management</div>
-        <p class="service-desc">Keeping your team organized and projects on track with the right tools.</p>
-        <div class="tag-group">
-          <span class="tag">ClickUp</span>
-          <span class="tag">Asana</span>
-          <span class="tag">Podio</span>
-        </div>
-      </div>
-
-      <div class="service-card reveal reveal-delay-5">
-        <div class="service-icon-wrap">🖥️</div>
-        <div class="service-name">Productivity &amp; Support</div>
-        <p class="service-desc">Admin support, helpdesk, and productivity suite management for your team.</p>
-        <div class="tag-group">
-          <span class="tag">M365</span>
-          <span class="tag">Freshdesk</span>
-          <span class="tag">Zendesk</span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ── EXPERIENCE ── -->
-  <section id="experience">
-    <div class="exp-layout">
-
-      <!-- Left: Header -->
-      <div class="exp-header reveal">
-        <p class="section-eyebrow">My Journey</p>
-        <h2 class="section-title">Professional Experience</h2>
-        <div class="section-line"></div>
-        <p class="section-desc">Years of hands-on work across design, development, and digital operations.</p>
-      </div>
-
-      <!-- Center: Timeline -->
-      <div class="timeline">
-
-        <div class="tl-item reveal">
-          <div class="tl-icon">💼</div>
-          <div class="tl-card">
-            <div class="tl-role">Graphics Designer / Virtual Assistant</div>
-            <div class="tl-org">Worldwide Holdings, United States</div>
-          </div>
-        </div>
-
-        <div class="tl-item reveal reveal-delay-1">
-          <div class="tl-icon">🏛️</div>
-          <div class="tl-card">
-            <div class="tl-role">ICT Officer-in-Charge / IT Administrator</div>
-            <div class="tl-org">ICT Office, Municipality of Cordova</div>
-          </div>
-        </div>
-
-        <div class="tl-item reveal reveal-delay-2">
-          <div class="tl-icon">💻</div>
-          <div class="tl-card">
-            <div class="tl-role">Web Developer</div>
-            <div class="tl-org">Cebu Web Designs, Cebu City</div>
-          </div>
-        </div>
-
-        <div class="tl-item reveal reveal-delay-3">
-          <div class="tl-icon">🔧</div>
-          <div class="tl-card">
-            <div class="tl-role">Technical Virtual Assistant</div>
-            <div class="tl-org">Jezweb Pty Ltd, Australia</div>
-          </div>
-        </div>
-
-        <div class="tl-item reveal reveal-delay-4">
-          <div class="tl-icon">🪟</div>
-          <div class="tl-card">
-            <div class="tl-role">Microsoft 365 IT Admin Support</div>
-            <div class="tl-org">Microsoft, United States</div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Stats -->
-      <div class="stats-grid">
-
-        <div class="stat-card reveal">
-          <div class="stat-emoji">🗓️</div>
-          <div class="stat-num">8+</div>
-          <div class="stat-label">Years of Experience</div>
-        </div>
-
-        <div class="stat-card reveal reveal-delay-1">
-          <div class="stat-emoji">🚀</div>
-          <div class="stat-num">20+</div>
-          <div class="stat-label">Projects Completed</div>
-        </div>
-
-        <div class="stat-card reveal reveal-delay-2">
-          <div class="stat-emoji">💯</div>
-          <div class="stat-num">100%</div>
-          <div class="stat-label">Client Satisfaction</div>
-        </div>
-
-        <div class="stat-card reveal reveal-delay-3">
-          <div class="stat-emoji">🌏</div>
-          <div class="stat-num">24/7</div>
-          <div class="stat-label">Reliable Support</div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ── SKILLS ── -->
-  <section id="skills">
-    <div class="skills-layout">
-
-      <!-- Left: Header -->
-      <div class="skills-header reveal">
-        <p class="section-eyebrow">Proficiency</p>
-        <h2 class="section-title">Skills &amp; Tools</h2>
-        <div class="section-line"></div>
-        <p class="section-desc">A snapshot of my core competencies, built through years of real-world projects.</p>
-      </div>
-
-      <!-- Right: Panel -->
-      <div class="skills-panel reveal">
-      <div class="skills-panel-glow"></div>
-
-      <div class="skill-row">
-
-        <div class="skill-item">
-          <div class="skill-head">
-            <span class="skill-name">Canva</span>
-            <span class="skill-pct">98%</span>
-          </div>
-          <div class="skill-bar"><div class="skill-fill" data-width="98"></div></div>
-        </div>
-
-        <div class="skill-item">
-          <div class="skill-head">
-            <span class="skill-name">Virtual Assistance</span>
-            <span class="skill-pct">90%</span>
-          </div>
-          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-        </div>
-
-        <div class="skill-item">
-          <div class="skill-head">
-            <span class="skill-name">WordPress + Elementor</span>
-            <span class="skill-pct">95%</span>
-          </div>
-          <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
-        </div>
-
-        <div class="skill-item">
-          <div class="skill-head">
-            <span class="skill-name">DNS &amp; Domain Management</span>
-            <span class="skill-pct">88%</span>
-          </div>
-          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
-        </div>
-
-        <div class="skill-item">
-          <div class="skill-head">
-            <span class="skill-name">Adobe Photoshop</span>
-            <span class="skill-pct">92%</span>
-          </div>
-          <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
-        </div>
-
-        <div class="skill-item">
-          <div class="skill-head">
-            <span class="skill-name">Project Management Tools</span>
-            <span class="skill-pct">85%</span>
-          </div>
-          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-        </div>
-
-      </div>
-    </div>
-
-    </div><!-- end skills-layout -->
-  </section>
-
-  <!-- ── FOOTER ── -->
-  <footer>
-    <div class="footer-left">
-      <div class="nav-logo">Geneva Daugdaug</div>
-      <p class="footer-copy">© 2026 Geneva Daugdaug. All rights reserved.</p>
-    </div>
-    <div class="footer-right">
-      <a href="https://www.linkedin.com/in/geneva-daugdaug-bb7b15140/" target="_blank" class="footer-link">LinkedIn</a>
-      <a href="https://www.youtube.com/channel/UCPqZDycrBTsmSQRcVuM3-6Q" target="_blank" class="footer-link">YouTube</a>
-      <a href="https://www.upwork.com/freelancers/~018397ada8abcbda99" target="_blank" class="footer-link">Upwork</a>
-    </div>
-  </footer>
+  </aside>
 
   <script>
-    // ── Scroll reveal + skill bar animation ──
-    const revealEls = document.querySelectorAll('.reveal');
-    const skillFills = document.querySelectorAll('.skill-fill');
-    let skillsAnimated = false;
+    (() => {
+      const $ = (s, r = document) => r.querySelector(s);
+      const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.12 });
-
-    revealEls.forEach(el => observer.observe(el));
-
-    // Animate skill bars when skills section enters view
-    const skillsSection = document.getElementById('skills');
-    const skillObserver = new IntersectionObserver((entries) => {
-      if (entries[0].isIntersecting && !skillsAnimated) {
-        skillsAnimated = true;
-        // Stagger each bar
-        skillFills.forEach((fill, i) => {
-          setTimeout(() => {
-            fill.style.width = fill.dataset.width + '%';
-          }, i * 120);
+      /* Sidebar meters */
+      const RING = 2 * Math.PI * 30;
+      setTimeout(() => {
+        $$('.ring').forEach(r => {
+          r.querySelector('.fill').style.strokeDashoffset = RING * (1 - r.dataset.value / 100);
         });
+        $$('.bar-fill').forEach(b => { b.style.width = b.dataset.value + '%'; });
+      }, 250);
+
+      /* Typing line */
+      const typed = $('#typed');
+      const phrases = [
+        'I design brand visuals.',
+        'I build websites that convert.',
+        'I set up domains and DNS.',
+        'I automate your workflows.',
+        'I keep your team organized.'
+      ];
+      if (!reduce) {
+        let p = 0, i = phrases[0].length, deleting = true;
+        const tick = () => {
+          const word = phrases[p];
+          i += deleting ? -1 : 1;
+          typed.textContent = word.slice(0, i);
+          let delay = deleting ? 28 : 55;
+          if (!deleting && i === word.length) { deleting = true; delay = 1900; }
+          else if (deleting && i === 0) { deleting = false; p = (p + 1) % phrases.length; delay = 350; }
+          setTimeout(tick, delay);
+        };
+        setTimeout(tick, 2200);
       }
-    }, { threshold: 0.3 });
 
-    if (skillsSection) skillObserver.observe(skillsSection);
+      /* Counters */
+      const countIO = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (!e.isIntersecting) return;
+          countIO.unobserve(e.target);
+          const el = e.target, end = +el.dataset.count, suf = el.dataset.suffix || '';
+          if (reduce) return;
+          const t0 = performance.now(), dur = 1400;
+          const step = now => {
+            const k = Math.min((now - t0) / dur, 1);
+            el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))) + suf;
+            if (k < 1) requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+        });
+      }, { threshold: 0.6 });
+      $$('[data-count]').forEach(el => countIO.observe(el));
 
-    // ── Subtle parallax on hero orbs ──
-    document.addEventListener('mousemove', (e) => {
-      const x = (e.clientX / window.innerWidth - 0.5) * 20;
-      const y = (e.clientY / window.innerHeight - 0.5) * 20;
-      const orb1 = document.querySelector('.hero-orb-1');
-      const orb2 = document.querySelector('.hero-orb-2');
-      if (orb1) orb1.style.transform = `translate(${x * 0.6}px, ${y * 0.6}px)`;
-      if (orb2) orb2.style.transform = `translate(${-x * 0.4}px, ${-y * 0.4}px)`;
-    });
+      /* Reveal on scroll */
+      const revealIO = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      $$('.reveal').forEach(el => revealIO.observe(el));
+
+      /* Current section label */
+      const label = $('#navLabel');
+      const navLinks = $$('[data-nav]');
+      const sectionIO = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (!e.isIntersecting) return;
+          const id = e.target.id;
+          if (label.textContent !== e.target.dataset.label) {
+            label.classList.add('swap');
+            setTimeout(() => { label.textContent = e.target.dataset.label; label.classList.remove('swap'); }, 180);
+          }
+          navLinks.forEach(a => a.classList.toggle('active', a.dataset.nav === id));
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      $$('main section[id]').forEach(s => sectionIO.observe(s));
+
+      /* Drawer + mobile info bar */
+      const drawer = $('#drawer'), info = $('#infoBar'), scrim = $('#scrim');
+      const mobile = matchMedia('(max-width: 920px)');
+      const setExpanded = (kind, val) => $$(`[data-open="${kind}"]`).forEach(b => b.setAttribute('aria-expanded', val));
+      const closeAll = () => {
+        drawer.classList.remove('open'); drawer.inert = true; setExpanded('menu', false);
+        info.classList.remove('open'); setExpanded('info', false);
+        scrim.classList.remove('show');
+      };
+      $$('[data-open="menu"]').forEach(b => b.addEventListener('click', () => {
+        closeAll(); drawer.classList.add('open'); drawer.inert = false; setExpanded('menu', true); scrim.classList.add('show');
+        $('.close-btn').focus();
+      }));
+      $$('[data-open="info"]').forEach(b => b.addEventListener('click', () => {
+        closeAll(); info.classList.add('open'); setExpanded('info', true); scrim.classList.add('show');
+      }));
+      scrim.addEventListener('click', closeAll);
+      $('[data-close]').addEventListener('click', closeAll);
+      $$('.drawer a').forEach(a => a.addEventListener('click', closeAll));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
+      mobile.addEventListener('change', closeAll);
+
+      /* Project filters */
+      $$('.filters button').forEach(btn => btn.addEventListener('click', () => {
+        $$('.filters button').forEach(b => b.classList.toggle('active', b === btn));
+        const f = btn.dataset.filter;
+        $('.projects').classList.toggle('filtered', f !== 'all');
+        $$('.project[data-cat]').forEach(p => p.classList.toggle('hide', f !== 'all' && p.dataset.cat !== f));
+      }));
+    })();
   </script>
 </body>
 </html>

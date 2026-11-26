@@ -802,7 +802,7 @@
         </button>
         <button class="nav-item" onclick="showPanel('changelog', this)">
           <span class="nav-item-icon">📋</span> Changelog
-          <span class="nav-badge">v1.9</span>
+          <span class="nav-badge">v2.0</span>
         </button>
         <button class="nav-item" onclick="showPanel('docs', this)">
           <span class="nav-item-icon">📖</span> Documentation
@@ -874,7 +874,7 @@
       <div class="stats-grid">
         <div class="stat-card">
           <div class="stat-label">Current Version</div>
-          <div class="stat-value">1.9.0</div>
+          <div class="stat-value">2.0.0</div>
           <div class="stat-sub">Latest release</div>
         </div>
         <div class="stat-card">
@@ -884,7 +884,7 @@
         </div>
         <div class="stat-card">
           <div class="stat-label">Deployments</div>
-          <div class="stat-value">14</div>
+          <div class="stat-value">17</div>
           <div class="stat-sub">Vercel production</div>
         </div>
         <div class="stat-card">
@@ -926,18 +926,18 @@
         <div class="dash-card">
           <div class="dash-card-title">🕒 Recent Activity</div>
           <div class="recent-item">
-            <div class="recent-dot dot-purple"></div>
-            <div class="recent-text"><strong>Space Grotesk font</strong>: Vibe Codex title updated with purple gradient + glow</div>
-            <div class="recent-date">May 31</div>
+            <div class="recent-dot dot-orange"></div>
+            <div class="recent-text"><strong>Homepage redesign</strong>: Arter-style CV layout with info bar, timeline, and project grid</div>
+            <div class="recent-date">Nov 26</div>
           </div>
           <div class="recent-item">
             <div class="recent-dot dot-blue"></div>
-            <div class="recent-text"><strong>Description updated</strong>: catchy copy on Vibe Codex — "From spark to shipped"</div>
-            <div class="recent-date">May 31</div>
+            <div class="recent-text"><strong>Role updated</strong>: ICT Officer-in-Charge / IT Administrator, ICT Office</div>
+            <div class="recent-date">Sep 21</div>
           </div>
           <div class="recent-item">
             <div class="recent-dot dot-green"></div>
-            <div class="recent-text"><strong>Solid card backgrounds</strong>: Vibe Codex cards set to #0d1120</div>
+            <div class="recent-text"><strong>Vibe Codex</strong>: removed the "Built with Claude Code" pill</div>
             <div class="recent-date">May 31</div>
           </div>
           <div class="recent-item">
@@ -1122,13 +1122,88 @@
 
       <div class="timeline-wrap">
 
-        <!-- v1.9.0 -->
+        <!-- v2.0.0 -->
         <div class="tl-block">
           <div class="tl-dot latest"></div>
           <div class="tl-header">
+            <span class="tl-version">v2.0.0</span>
+            <span class="tl-vname">Arter-Style Redesign</span>
+            <span class="v-badge v-latest">Latest</span>
+            <span class="tl-date">Nov 26, 2026</span>
+          </div>
+
+          <div class="tl-card">
+            <div class="tl-cat">🎨 Design & Layout</div>
+            <div class="change-row">
+              <span class="cpill cp-new">New</span>
+              <span class="change-row-text"><strong>Homepage rebuilt</strong> in an Arter-inspired CV layout: charcoal panels, yellow accent, Poppins + Courier Prime</span>
+            </div>
+            <div class="change-row">
+              <span class="cpill cp-new">New</span>
+              <span class="change-row-text"><strong>Profile info bar</strong>: avatar, details, skill rings, skill bars, tools checklist, socials</span>
+            </div>
+            <div class="change-row">
+              <span class="cpill cp-new">New</span>
+              <span class="change-row-text"><strong>Hero</strong>: new headline, <code>&lt;code&gt;</code> typing line, animated counters</span>
+            </div>
+            <div class="change-row">
+              <span class="cpill cp-new">New</span>
+              <span class="change-row-text"><strong>Work History timeline</strong> + <strong>Recent Projects</strong> grid with Live / Local filters</span>
+            </div>
+            <div class="change-row">
+              <span class="cpill cp-new">New</span>
+              <span class="change-row-text"><strong>Contact Information</strong> cards and project CTA banner</span>
+            </div>
+          </div>
+
+          <div class="tl-card">
+            <div class="tl-cat">🧭 Navigation</div>
+            <div class="change-row">
+              <span class="cpill cp-new">New</span>
+              <span class="change-row-text"><strong>Right menu bar</strong>: current-section label, section dots, back-to-top, slide-out menu</span>
+            </div>
+            <div class="change-row">
+              <span class="cpill cp-new">New</span>
+              <span class="change-row-text"><strong>Mobile</strong>: top bar with slide-out profile and menu panels</span>
+            </div>
+            <div class="change-row">
+              <span class="cpill cp-fix">Fix</span>
+              <span class="change-row-text">Removed footer/menu links to Vibe Codex, Changelog, Docs, and "Order now" links on services</span>
+            </div>
+          </div>
+
+          <div class="tl-card">
+            <div class="tl-cat">✏️ Content</div>
+            <div class="change-row">
+              <span class="cpill cp-fix">Fix</span>
+              <span class="change-row-text"><strong>Role updated</strong>: ICT Officer-in-Charge / IT Administrator, ICT Office, Municipality of Cordova</span>
+            </div>
+            <div class="change-row">
+              <span class="cpill cp-fix">Fix</span>
+              <span class="change-row-text">Removed "Built with Claude Code" pill from Vibe Codex</span>
+            </div>
+          </div>
+
+          <div class="tl-card">
+            <div class="tl-cat">🚀 Deployment</div>
+            <div class="change-row">
+              <span class="cpill cp-deploy">Deploy</span>
+              <span class="change-row-text">Pushed to <strong>GitHub</strong>: branch <code>portfolio-revamp</code></span>
+            </div>
+            <div class="change-row">
+              <span class="cpill cp-deploy">Deploy</span>
+              <span class="change-row-text">Promoted to <strong>Vercel production</strong>, live at genevadaugdaug.com</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- v1.9.0 -->
+        <div class="tl-block">
+          <div class="tl-dot"></div>
+          <div class="tl-header">
             <span class="tl-version">v1.9.0</span>
             <span class="tl-vname">Vibe Codex</span>
-            <span class="v-badge v-latest">Latest</span>
+            <span class="v-badge v-feature">Feature</span>
             <span class="tl-date">May 31, 2026</span>
           </div>
 
