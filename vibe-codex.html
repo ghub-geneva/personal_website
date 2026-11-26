@@ -485,6 +485,53 @@
       margin: 1.25rem 0;
     }
 
+    /* ── PASSWORD PROMPT ── */
+    .pw-modal { max-width: 380px; text-align: center; padding: 2.25rem 2.25rem 2rem; position: relative; }
+    .pw-modal .modal-close { position: absolute; top: 1rem; right: 1rem; }
+    .pw-icon {
+      width: 52px; height: 52px;
+      margin: 0 auto 1.1rem;
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem;
+      background: linear-gradient(135deg, var(--purple-1), var(--purple-2));
+      box-shadow: 0 0 24px rgba(139,92,246,0.35);
+    }
+    .pw-title { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 1.2rem; font-weight: 800; margin-bottom: 0.3rem; }
+    .pw-sub { color: var(--muted); font-size: 0.83rem; margin-bottom: 1.5rem; }
+    .pw-input-wrap { position: relative; margin-bottom: 0.9rem; }
+    .pw-input {
+      width: 100%;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.75rem 2.75rem 0.75rem 1rem;
+      color: var(--text);
+      font: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .pw-input:focus { border-color: var(--purple-2); box-shadow: 0 0 0 3px rgba(139,92,246,0.15); }
+    .pw-input.error { border-color: #f87171; box-shadow: 0 0 0 3px rgba(248,113,113,0.12); animation: pw-shake 0.35s ease; }
+    @keyframes pw-shake { 0%,100% { transform: translateX(0); } 20% { transform: translateX(-6px); } 60% { transform: translateX(6px); } }
+    .pw-toggle {
+      position: absolute; right: 0.6rem; top: 50%; transform: translateY(-50%);
+      background: none; border: 0; cursor: pointer;
+      color: var(--dim); font-size: 1rem; padding: 0.25rem;
+    }
+    .pw-toggle:hover { color: var(--muted); }
+    .pw-error { color: #f87171; font-size: 0.78rem; min-height: 1.1rem; margin-bottom: 0.6rem; }
+    .pw-btn {
+      width: 100%;
+      background: linear-gradient(135deg, var(--purple-1), var(--purple-2));
+      border: 0; border-radius: 10px;
+      color: #fff; font: inherit; font-size: 0.9rem; font-weight: 700;
+      padding: 0.8rem; cursor: pointer;
+      transition: opacity 0.2s, transform 0.15s;
+    }
+    .pw-btn:hover { opacity: 0.88; transform: translateY(-1px); }
+
     /* ── FOOTER ── */
     footer {
       position: relative;
@@ -528,8 +575,8 @@
     <span class="nav-logo">Geneva Daugdaug</span>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
-      <li><a href="documentation.html">Docs</a></li>
-      <li><a href="changelog.html">Changelog</a></li>
+      <li><a href="documentation.html" data-locked>Docs</a></li>
+      <li><a href="changelog.html" data-locked>Changelog</a></li>
       <li><a href="vibe-codex.html" class="active">Vibe Codex</a></li>
     </ul>
   </nav>
@@ -733,8 +780,8 @@
     <p class="footer-copy">© 2026 Geneva Daugdaug. All rights reserved.</p>
     <div class="footer-links">
       <a href="index.html">Home</a>
-      <a href="documentation.html">Docs</a>
-      <a href="changelog.html">Changelog</a>
+      <a href="documentation.html" data-locked>Docs</a>
+      <a href="changelog.html" data-locked>Changelog</a>
       <a href="https://github.com/ghub-geneva/personal_website" target="_blank">GitHub</a>
     </div>
   </footer>
@@ -1068,6 +1115,24 @@
     })();
   </script>
 
+  <!-- Password prompt for locked links -->
+  <div class="modal-overlay" id="modal-pw" onclick="closeOnOverlay(event, 'modal-pw')">
+    <div class="modal pw-modal" role="dialog" aria-modal="true" aria-labelledby="pw-title">
+      <button class="modal-close" onclick="closeModal('modal-pw')" aria-label="Close">✕</button>
+      <div class="pw-icon">🔐</div>
+      <div class="pw-title" id="pw-title">Restricted Page</div>
+      <p class="pw-sub">Enter the password to open <span id="pw-target">this page</span>.</p>
+      <form id="pw-form" autocomplete="off">
+        <div class="pw-input-wrap">
+          <input id="pw-input" class="pw-input" type="password" placeholder="Password" aria-label="Password" />
+          <button type="button" class="pw-toggle" id="pw-toggle" aria-label="Show password">👁</button>
+        </div>
+        <p class="pw-error" id="pw-error" aria-live="polite"></p>
+        <button type="submit" class="pw-btn">Unlock</button>
+      </form>
+    </div>
+  </div>
+
   <script>
     function openModal(id) {
       document.getElementById(id).classList.add('open');
@@ -1088,6 +1153,50 @@
         });
       }
     });
+
+    /* Password prompt for Docs / Changelog links (shares the admin panel's session unlock) */
+    (function() {
+      const PASSWORD = 'Batinawong14';
+      const KEY = 'admin_auth';
+      const input = document.getElementById('pw-input');
+      const error = document.getElementById('pw-error');
+      let target = null;
+
+      const isUnlocked = () => { try { return sessionStorage.getItem(KEY) === '1'; } catch (e) { return false; } };
+
+      document.querySelectorAll('a[data-locked]').forEach(link => {
+        link.addEventListener('click', e => {
+          if (isUnlocked()) return;
+          e.preventDefault();
+          target = link.getAttribute('href');
+          document.getElementById('pw-target').textContent = link.textContent.trim();
+          input.value = '';
+          input.type = 'password';
+          error.textContent = '';
+          openModal('modal-pw');
+          setTimeout(() => input.focus(), 50);
+        });
+      });
+
+      document.getElementById('pw-toggle').addEventListener('click', () => {
+        input.type = input.type === 'password' ? 'text' : 'password';
+      });
+
+      document.getElementById('pw-form').addEventListener('submit', e => {
+        e.preventDefault();
+        if (input.value === PASSWORD) {
+          try { sessionStorage.setItem(KEY, '1'); } catch (err) {}
+          window.location.href = target;
+          return;
+        }
+        error.textContent = 'Incorrect password. Try again.';
+        input.classList.remove('error');
+        void input.offsetWidth;
+        input.classList.add('error');
+        input.value = '';
+        input.focus();
+      });
+    })();
   </script>
 
 </body>
